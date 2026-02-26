@@ -1,0 +1,106 @@
+.payment-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.payment-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.payment-card h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.payment-card hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin-bottom: 20px;
+}
+
+.pay-with {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.payment-methods {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.payment-methods label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: #ff7a18;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.save-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 25px;
+  font-size: 14px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  background: #ff7a18;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pay-btn:hover {
+  background: #e86a0f;
+}
+
+.privacy {
+  font-size: 12px;
+  color: #999;
+  margin-top: 15px;
+  line-height: 1.5;
+}

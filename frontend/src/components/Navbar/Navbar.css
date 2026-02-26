@@ -1,0 +1,91 @@
+.navbar {
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: #ff7a00;
+  font-weight: 700;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* MENU */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  color: #49557e;
+  font-size: 17px;
+}
+
+.navbar-menu li {
+  cursor: pointer;
+  position: relative;
+}
+
+.navbar-menu li:hover {
+  color: #ff7a00;
+}
+
+/* ACTIVE LINK */
+.navbar-menu .active {
+  padding-bottom: 2px;
+  
+}
+
+.navbar-menu .active::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #ff7a00;
+  left: 0;
+  bottom: -6px;
+}
+
+RIGHT SIDE
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+/* BUTTON */
+.btn {
+  background: #ff7a00;
+  color: #ffffff;
+  border: none;
+  margin-right: 60px;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #e96c00;
+}
+
+/*  RESPONSIVE  */
+
+@media (max-width: 900px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .btn {
+    padding: 8px 20px;
+  }
+}
